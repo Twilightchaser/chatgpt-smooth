@@ -11,7 +11,7 @@ A native Windows startup animation and launcher for the ChatGPT desktop applicat
 - Local-only rendering; no browser cookies, credentials, network calls or analytics.
 
 ## Quick start
-1. Download the Windows ZIP from [Releases](https://github.com/Twilightchaser/chatgpt-smooth/releases), unzip it.
+1. Download the [source ZIP](https://github.com/Twilightchaser/chatgpt-smooth/archive/refs/heads/main.zip), extract it, and build with the included build.ps1.
 2. Run **ChatGPT-Smooth.exe** for the current ChatGPT/Work app, or **Classic-Smooth.cmd** for the Classic desktop app.
 3. **Preview-Smooth.cmd** plays the animation without opening ChatGPT. Click or press Space to skip.
 
