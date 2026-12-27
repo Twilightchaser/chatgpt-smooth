@@ -1,0 +1,5 @@
+*.exe
+*.zip
+Settings/
+fps.txt
+smooth[0-9].png
